@@ -38,7 +38,7 @@ const MIME = {
 // Only these browser builds are public. Keep the rest of node_modules outside the web root.
 const documentAssets = new Map([
   ["/vendor/resume-documents/pdf-parse.es.js", "pdf-parse/dist/pdf-parse/web/pdf-parse.es.js"],
-  ["/vendor/resume-documents/pdf.worker.min.mjs", "pdf-parse/dist/pdf-parse/web/pdf.worker.min.mjs"],
+  ["/vendor/resume-documents/pdf.worker.mjs", "pdf-parse/dist/pdf-parse/web/pdf.worker.mjs"],
   ["/vendor/resume-documents/mammoth.browser.min.js", "mammoth/mammoth.browser.min.js"],
 ]);
 
