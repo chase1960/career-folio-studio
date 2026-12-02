@@ -118,7 +118,7 @@
     const { PDFParse } = await import(documentAsset("pdf-parse.es.js")).catch(() => {
       throw parserUnavailable();
     });
-    PDFParse.setWorker(documentAsset("pdf.worker.min.mjs"));
+    PDFParse.setWorker(documentAsset("pdf.worker.mjs"));
     const parser = new PDFParse({
       data: await file.arrayBuffer(), isEvalSupported: false, verbosity: 0,
     });
